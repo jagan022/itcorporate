@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | IT Corporate</title>
+  <meta name="description" content="Contact IT Corporate for enterprise IT support, modernization planning, and technology consulting." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-contact">
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="itcorporate.html">
+        <span class="brand-mark">IT</span>
+        <span>IT CORPORATE</span>
+      </a>
+      <nav class="nav-links">
+        <a href="itcorporate.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero-contact">
+      <div class="container hero-grid">
+        <div>
+          <p class="tag" style="display:inline-block; margin-bottom:12px;">Let's connect</p>
+          <h1>Ready to modernize your technology stack?</h1>
+          <p>Share your goals and we’ll help you shape the right roadmap for secure growth and day-to-day resilience.</p>
+        </div>
+        <div class="hero-card reveal">
+          <h3>Contact details</h3>
+          <ul>
+            <li>Email: hello@itcorporate.com</li>
+            <li>Phone: +1 (555) 123-4567</li>
+            <li>Office: 123 Corporate Blvd, Suite 500</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <div class="contact-card reveal">
+          <h3>Start a conversation</h3>
+          <p>Tell us about your current challenges and the outcomes you want to achieve. We typically reply within one business day.</p>
+        </div>
+        <div class="contact-card reveal">
+          <form>
+            <div class="form-group">
+              <label for="name">Full name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Work email</label>
+              <input id="email" name="email" type="email" placeholder="name@company.com" required />
+            </div>
+            <div class="form-group">
+              <label for="company">Company</label>
+              <input id="company" name="company" type="text" placeholder="Your company" />
+            </div>
+            <div class="form-group">
+              <label for="interest">Primary interest</label>
+              <select id="interest" name="interest">
+                <option>Cloud migration</option>
+                <option>Security services</option>
+                <option>Custom software</option>
+                <option>Managed operations</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Project details</label>
+              <textarea id="message" name="message" placeholder="Share a few details about your goals..."></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">Send request</button>
+            <p id="form-feedback" style="margin-top: 12px; color: #8ee7ff;"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© <span id="year"></span> IT Corporate</span>
+      <div class="social-links">
+        <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
+        <a href="https://www.twitter.com" target="_blank" rel="noreferrer" aria-label="Twitter">X</a>
+        <a href="https://www.github.com" target="_blank" rel="noreferrer" aria-label="GitHub">GH</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
